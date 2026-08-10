@@ -1,0 +1,235 @@
+<title>プライバシーポリシー | あかりの宅トレ</title>
+<style>
+  :root {
+    --bg: #FFF8F6;
+    --surface: #FFFFFF;
+    --text: #1F1B1A;
+    --subtext: #8A7F7C;
+    --accent: #F27A93;
+    --accent-soft: #FDEDF1;
+    --border: #F0E4E1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1C1514;
+      --surface: #241B1A;
+      --text: #F5EDEB;
+      --subtext: #B8A9A6;
+      --accent: #F79CB0;
+      --accent-soft: #3A2429;
+      --border: #3A2C2A;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1C1514;
+    --surface: #241B1A;
+    --text: #F5EDEB;
+    --subtext: #B8A9A6;
+    --accent: #F79CB0;
+    --accent-soft: #3A2429;
+    --border: #3A2C2A;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 18px;
+    height: 1.5px;
+    background: var(--accent);
+    display: inline-block;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.35;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin: 0 0 40px;
+  }
+  .pill {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--subtext);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  .lede {
+    color: var(--subtext);
+    font-size: 15.5px;
+    margin: 0 0 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+  article + article { margin-top: 40px; }
+  .clause-num {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    display: block;
+    margin-bottom: 6px;
+  }
+  h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 12px; font-size: 15.5px; }
+  ul { margin: 0 0 12px; padding-left: 1.3em; }
+  li { margin-bottom: 6px; font-size: 15.5px; }
+  strong { font-weight: 700; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .contact {
+    margin-top: 56px;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+  }
+  .contact h2 { margin-bottom: 8px; }
+  .contact p { color: var(--subtext); margin-bottom: 4px; }
+  .contact a { color: var(--text); font-weight: 600; }
+  footer {
+    margin-top: 40px;
+    font-size: 12.5px;
+    color: var(--subtext);
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (max-width: 480px) {
+    .page { padding: 40px 18px 72px; }
+    h1 { font-size: 25px; }
+  }
+</style>
+
+<div class="page">
+  <p class="eyebrow">あかりの宅トレ</p>
+  <h1>プライバシーポリシー</h1>
+  <div class="meta">
+    <span class="pill">最終更新日 2026-08-10</span>
+    <span class="pill">v1.0</span>
+  </div>
+  <p class="lede">
+    「あかりの宅トレ」（以下「本アプリ」）における、お客様の情報の取り扱いについて説明します。
+    本アプリは会員登録・サーバーへのデータ送信を必要としないローカル完結型のアプリであり、
+    取得する情報は最小限にとどめています。
+  </p>
+
+  <article>
+    <span class="clause-num">第1条</span>
+    <h2>基本方針</h2>
+    <p>
+      本アプリの開発・運営者（以下「運営者」）は、お客様のプライバシーを尊重し、
+      個人情報の保護に関する法律その他関係法令を遵守します。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第2条</span>
+    <h2>端末内に保存する情報</h2>
+    <p>本アプリは以下の情報を、お客様の端末内（AsyncStorage）にのみ保存します。運営者のサーバーへ送信・保存されることはありません。</p>
+    <ul>
+      <li>オンボーディングでの回答内容（目的・希望部位・頻度など）</li>
+      <li>選択したコース・進捗状況</li>
+      <li>ワークアウトの実施記録・継続日数</li>
+    </ul>
+    <p>アプリを削除すると、これらの情報も端末から消去されます。</p>
+  </article>
+
+  <article>
+    <span class="clause-num">第3条</span>
+    <h2>サブスクリプション管理に伴い取得される情報</h2>
+    <p>
+      本アプリは、サブスクリプション（定期購入）の管理に RevenueCat, Inc. のSDKを利用しています。
+      これにより、購入・更新・解約に関する取引情報、匿名のアプリ利用者ID、端末・OSに関する情報が
+      RevenueCat社を通じて処理されます。詳細は
+      <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCatのプライバシーポリシー</a>
+      をご確認ください。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第4条</span>
+    <h2>決済情報について</h2>
+    <p>
+      本アプリはクレジットカード番号等の決済情報を直接取り扱いません。
+      お支払いはApple（App Store）を通じて処理され、Appleのプライバシーポリシーが適用されます。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第5条</span>
+    <h2>広告・トラッキングについて</h2>
+    <p>
+      本アプリは広告SDK・第三者アクセス解析SDKを組み込んでおらず、
+      他社アプリを横断した行動トラッキングは行いません。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第6条</span>
+    <h2>お子様のプライバシー</h2>
+    <p>
+      本アプリは13歳未満のお子様を対象としておらず、意図的にお子様から個人情報を取得することはありません。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第7条</span>
+    <h2>情報の削除・開示請求</h2>
+    <p>
+      端末内の情報は、アプリ削除または設定画面内の「データリセット」機能により消去できます。
+      RevenueCat側で保持される利用者IDに関する削除・開示をご希望の場合は、下記お問い合わせ先までご連絡ください。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第8条</span>
+    <h2>本ポリシーの変更</h2>
+    <p>
+      本ポリシーの内容は、法令の改正やサービス内容の変更に応じて予告なく改定することがあります。
+      重要な変更がある場合は、アプリ内でお知らせします。
+    </p>
+  </article>
+
+  <div class="contact">
+    <h2>お問い合わせ</h2>
+    <p>本ポリシーに関するご質問・開示請求は、以下までご連絡ください。</p>
+    <p><a href="mailto:ryosuke.mikami.web@gmail.com">ryosuke.mikami.web@gmail.com</a></p>
+  </div>
+
+  <footer>あかりの宅トレ — Privacy Policy</footer>
+</div>

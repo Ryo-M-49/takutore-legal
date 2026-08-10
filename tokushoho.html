@@ -1,0 +1,243 @@
+<title>特定商取引法に基づく表記 | あかりの宅トレ</title>
+<style>
+  :root {
+    --bg: #FFF8F6;
+    --surface: #FFFFFF;
+    --text: #1F1B1A;
+    --subtext: #8A7F7C;
+    --accent: #F27A93;
+    --accent-soft: #FDEDF1;
+    --border: #F0E4E1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1C1514;
+      --surface: #241B1A;
+      --text: #F5EDEB;
+      --subtext: #B8A9A6;
+      --accent: #F79CB0;
+      --accent-soft: #3A2429;
+      --border: #3A2C2A;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1C1514;
+    --surface: #241B1A;
+    --text: #F5EDEB;
+    --subtext: #B8A9A6;
+    --accent: #F79CB0;
+    --accent-soft: #3A2429;
+    --border: #3A2C2A;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 18px;
+    height: 1.5px;
+    background: var(--accent);
+    display: inline-block;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin: 0 0 40px;
+  }
+  .pill {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--subtext);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  .lede {
+    color: var(--subtext);
+    font-size: 15.5px;
+    margin: 0 0 40px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+  .note {
+    font-size: 13.5px;
+    color: var(--subtext);
+    background: var(--accent-soft);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 0 0 8px;
+  }
+
+  .sheet {
+    border-top: 1px solid var(--border);
+  }
+  dl.row {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+    margin: 0;
+  }
+  dt {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--subtext);
+    letter-spacing: 0.02em;
+    padding-top: 2px;
+  }
+  dd {
+    margin: 0;
+    font-size: 15.5px;
+  }
+  dd p { margin: 0 0 8px; }
+  dd p:last-child { margin-bottom: 0; }
+  dd ul { margin: 0; padding-left: 1.2em; }
+  dd li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .price-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+  }
+  .price-table th, .price-table td {
+    text-align: left;
+    padding: 6px 10px 6px 0;
+  }
+  .price-table th {
+    color: var(--subtext);
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .price-table td.num { font-variant-numeric: tabular-nums; }
+  footer {
+    margin-top: 40px;
+    font-size: 12.5px;
+    color: var(--subtext);
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (max-width: 560px) {
+    .page { padding: 40px 18px 72px; }
+    h1 { font-size: 22px; }
+    dl.row { grid-template-columns: 1fr; gap: 6px; }
+  }
+</style>
+
+<div class="page">
+  <p class="eyebrow">あかりの宅トレ</p>
+  <h1>特定商取引法に基づく表記</h1>
+  <div class="meta">
+    <span class="pill">最終更新日 2026-08-10</span>
+  </div>
+  <p class="lede">
+    特定商取引法第11条に基づき、以下の通り表示します。
+  </p>
+
+  <div class="sheet">
+    <dl class="row">
+      <dt>販売業者</dt>
+      <dd><p>Ryosuke Mikami（個人事業主）</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>運営統括責任者</dt>
+      <dd><p>Ryosuke Mikami</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>所在地</dt>
+      <dd><p>ご請求をいただいた場合、遅滞なく開示いたします。下記メールアドレスまでご連絡ください。</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>電話番号</dt>
+      <dd><p>ご請求をいただいた場合、遅滞なく開示いたします。下記メールアドレスまでご連絡ください。</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>メールアドレス</dt>
+      <dd><p><a href="mailto:ryosuke.mikami.web@gmail.com">ryosuke.mikami.web@gmail.com</a></p></dd>
+    </dl>
+    <dl class="row">
+      <dt>販売価格</dt>
+      <dd>
+        <table class="price-table">
+          <thead><tr><th>プラン</th><th>価格（税込）</th><th>無料トライアル</th></tr></thead>
+          <tbody>
+            <tr><td>年額プラン</td><td class="num">¥7,000 / 年</td><td>7日間</td></tr>
+            <tr><td>月額プラン</td><td class="num">¥900 / 月</td><td>なし</td></tr>
+          </tbody>
+        </table>
+      </dd>
+    </dl>
+    <dl class="row">
+      <dt>price以外の必要料金</dt>
+      <dd><p>上記価格の他に、インターネット接続に伴う通信費はお客様のご負担となります。</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>お支払い方法</dt>
+      <dd><p>App Store決済（ご利用のApple IDに紐づくお支払い方法）</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>お支払い時期</dt>
+      <dd>
+        <ul>
+          <li>無料トライアル終了時、または購入手続き完了時に課金が発生します。</li>
+          <li>以降は各更新日に自動的に更新・課金されます。</li>
+        </ul>
+      </dd>
+    </dl>
+    <dl class="row">
+      <dt>サービス提供時期</dt>
+      <dd><p>購入手続き完了後、即時にご利用いただけます。</p></dd>
+    </dl>
+    <dl class="row">
+      <dt>返品・キャンセル</dt>
+      <dd>
+        <p>
+          デジタルコンテンツの性質上、購入済み期間分の返品・返金は原則お受けできません。
+          サブスクリプションの解約は、端末の「設定」＞ Apple ID ＞「サブスクリプション」からいつでも可能です。
+          解約手続きを行わない限り、期間終了後も自動更新されます。
+        </p>
+      </dd>
+    </dl>
+    <dl class="row">
+      <dt>動作環境</dt>
+      <dd><p>iOS端末（対応する最新バージョンのiOSを推奨）</p></dd>
+    </dl>
+  </div>
+
+  <footer>あかりの宅トレ — 特定商取引法に基づく表記</footer>
+</div>

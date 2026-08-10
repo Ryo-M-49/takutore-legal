@@ -1,0 +1,280 @@
+<title>利用規約 | あかりの宅トレ</title>
+<style>
+  :root {
+    --bg: #FFF8F6;
+    --surface: #FFFFFF;
+    --text: #1F1B1A;
+    --subtext: #8A7F7C;
+    --accent: #F27A93;
+    --accent-soft: #FDEDF1;
+    --border: #F0E4E1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1C1514;
+      --surface: #241B1A;
+      --text: #F5EDEB;
+      --subtext: #B8A9A6;
+      --accent: #F79CB0;
+      --accent-soft: #3A2429;
+      --border: #3A2C2A;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1C1514;
+    --surface: #241B1A;
+    --text: #F5EDEB;
+    --subtext: #B8A9A6;
+    --accent: #F79CB0;
+    --accent-soft: #3A2429;
+    --border: #3A2C2A;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 18px;
+    height: 1.5px;
+    background: var(--accent);
+    display: inline-block;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.35;
+    margin: 0 0 14px;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin: 0 0 40px;
+  }
+  .pill {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--subtext);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  .lede {
+    color: var(--subtext);
+    font-size: 15.5px;
+    margin: 0 0 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+  article + article { margin-top: 40px; }
+  .clause-num {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12.5px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    display: block;
+    margin-bottom: 6px;
+  }
+  h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 12px; font-size: 15.5px; }
+  ul, ol { margin: 0 0 12px; padding-left: 1.3em; }
+  li { margin-bottom: 6px; font-size: 15.5px; }
+  strong { font-weight: 700; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14.5px;
+  }
+  .price-table th, .price-table td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .price-table th {
+    color: var(--subtext);
+    font-weight: 600;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .price-table td.num { font-variant-numeric: tabular-nums; }
+  .contact {
+    margin-top: 56px;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+  }
+  .contact h2 { margin-bottom: 8px; }
+  .contact p { color: var(--subtext); margin-bottom: 4px; }
+  .contact a { color: var(--text); font-weight: 600; }
+  footer {
+    margin-top: 40px;
+    font-size: 12.5px;
+    color: var(--subtext);
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (max-width: 480px) {
+    .page { padding: 40px 18px 72px; }
+    h1 { font-size: 25px; }
+    .price-table { display: block; overflow-x: auto; }
+  }
+</style>
+
+<div class="page">
+  <p class="eyebrow">あかりの宅トレ</p>
+  <h1>利用規約</h1>
+  <div class="meta">
+    <span class="pill">最終更新日 2026-08-10</span>
+    <span class="pill">v1.0</span>
+  </div>
+  <p class="lede">
+    この利用規約（以下「本規約」）は、「あかりの宅トレ」（以下「本アプリ」）の利用条件を定めるものです。
+    本アプリをダウンロード・利用することで、お客様は本規約に同意したものとみなされます。
+  </p>
+
+  <article>
+    <span class="clause-num">第1条</span>
+    <h2>適用</h2>
+    <p>本規約は、本アプリの提供者（以下「運営者」）とお客様との間の、本アプリの利用に関する一切の関係に適用されます。</p>
+  </article>
+
+  <article>
+    <span class="clause-num">第2条</span>
+    <h2>サービス内容</h2>
+    <p>
+      本アプリは、AIキャラクター「中村あかり」がナビゲートする、器具を使わない自宅向けトレーニングメニューを
+      提供するフィットネスアプリです。「中村あかり」はAIにより生成された仮想キャラクターであり、実在の人物ではありません。
+    </p>
+    <p>
+      本アプリが提供するトレーニング内容は一般的な運動プログラムであり、医療行為・医学的助言ではなく、
+      特定の効果を保証するものではありません。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第3条</span>
+    <h2>利用環境</h2>
+    <p>本アプリはiOS端末向けに提供されます。快適にご利用いただくため、対応するiOSの最新バージョンへの更新を推奨します。</p>
+  </article>
+
+  <article>
+    <span class="clause-num">第4条</span>
+    <h2>サブスクリプション・料金</h2>
+    <p>本アプリの主要機能の利用には、以下いずれかのサブスクリプションプランへの加入が必要です。</p>
+    <table class="price-table">
+      <thead>
+        <tr><th>プラン</th><th>価格（税込）</th><th>無料トライアル</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>年額プラン</td><td class="num">¥7,000 / 年</td><td>7日間</td></tr>
+        <tr><td>月額プラン</td><td class="num">¥900 / 月</td><td>なし</td></tr>
+      </tbody>
+    </table>
+    <p>お支払いは、ご利用のApple IDに紐づくApp Storeアカウントを通じて行われます。</p>
+  </article>
+
+  <article>
+    <span class="clause-num">第5条</span>
+    <h2>無料トライアルと自動更新</h2>
+    <ul>
+      <li>年額プランには7日間の無料トライアルが付帯します。トライアル期間中に解約しない場合、期間終了時に自動的に有料プランへ移行し、課金が発生します。</li>
+      <li>各プランは、期間終了の24時間前までに解約手続きが行われない限り、自動的に同一期間で更新されます。</li>
+      <li>更新料金は、更新日の24時間以内にお客様のApple IDアカウントに課金されます。</li>
+    </ul>
+  </article>
+
+  <article>
+    <span class="clause-num">第6条</span>
+    <h2>解約・返金</h2>
+    <p>
+      サブスクリプションの解約は、お使いの端末の「設定」＞ Apple ID ＞「サブスクリプション」から、
+      いつでも行うことができます。本アプリ内から直接解約することはできません。
+    </p>
+    <p>
+      購入済み期間分の返金は原則として行われません。返金に関するご要望は、Appleの規定に従い
+      App Storeを通じてお手続きください。
+    </p>
+  </article>
+
+  <article>
+    <span class="clause-num">第7条</span>
+    <h2>禁止事項</h2>
+    <ul>
+      <li>本アプリの複製・改変・逆コンパイル・逆アセンブル等を行うこと</li>
+      <li>本アプリの運営を妨害する行為</li>
+      <li>不正な手段によりサブスクリプションを利用する行為</li>
+      <li>その他、運営者が不適切と判断する行為</li>
+    </ul>
+  </article>
+
+  <article>
+    <span class="clause-num">第8条</span>
+    <h2>免責事項</h2>
+    <ul>
+      <li>本アプリのトレーニングは自己責任で行ってください。体調に異変を感じた場合は直ちに中止し、必要に応じて医師にご相談ください。</li>
+      <li>持病・妊娠中・怪我の治療中など、身体状況に不安がある場合は、開始前に医師に相談してください。</li>
+      <li>本アプリの利用により生じたいかなる損害についても、運営者は法令上許容される範囲で責任を負いません。</li>
+    </ul>
+  </article>
+
+  <article>
+    <span class="clause-num">第9条</span>
+    <h2>知的財産権</h2>
+    <p>本アプリ内のコンテンツ（テキスト・画像・キャラクター「中村あかり」を含む）に関する知的財産権は、運営者または正当な権利者に帰属します。</p>
+  </article>
+
+  <article>
+    <span class="clause-num">第10条</span>
+    <h2>規約の変更</h2>
+    <p>運営者は、必要と判断した場合、お客様への事前通知なく本規約を変更できるものとします。変更後の規約は、本アプリ内での掲示をもって効力を生じます。</p>
+  </article>
+
+  <article>
+    <span class="clause-num">第11条</span>
+    <h2>準拠法・裁判管轄</h2>
+    <p>本規約の解釈にあたっては日本法を準拠法とします。本アプリに関して紛争が生じた場合には、運営者の所在地を管轄する裁判所を専属的合意管轄とします。</p>
+  </article>
+
+  <div class="contact">
+    <h2>お問い合わせ</h2>
+    <p>本規約に関するご質問は、以下までご連絡ください。</p>
+    <p><a href="mailto:ryosuke.mikami.web@gmail.com">ryosuke.mikami.web@gmail.com</a></p>
+  </div>
+
+  <footer>あかりの宅トレ — Terms of Service</footer>
+</div>
